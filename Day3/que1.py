@@ -1,5 +1,5 @@
-length = float(input("Enter Length"))
-breadth = float(input("Ener Breadth"))
+length = float(input("Enter Length :"))
+breadth = float(input("Ener Breadth : "))
 
 area = length * breadth
 perimeter = 2 * (length + breadth)
