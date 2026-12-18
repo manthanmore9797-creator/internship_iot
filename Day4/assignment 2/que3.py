@@ -1,3 +1,6 @@
+#Q3. Write a function student_result(name, marks) that accepts student name and marks and
+#prints whether the student has passed. Consider marks ≥ 40 as passing.
+
 def student_result():
     print("Student Name :",name)
     print(" Marks :", marks)

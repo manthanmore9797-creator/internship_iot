@@ -1,3 +1,10 @@
+#Q1. Write a function show_details() that accepts name, age, and city as arguments.
+#Display all details.
+#If age is less than 18, print "Minor".
+#If age is between 18 and 59, print "Adult".
+#If age is 60 or above, print "Senior Citizen".
+#Convert the city name to uppercase before displaying it.
+
 def show_details(Name ,age ,city ) :
     (print("Enter your name :",Name))
     print("Enter your age :",age)
