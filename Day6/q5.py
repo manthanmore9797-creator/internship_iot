@@ -3,7 +3,7 @@
 fruits = {"Apple","Banana","Mango","orange" }
 
 fruits.add("Grapes")
-fruits.add*("Papaya")
+fruits.add("Papaya")
 fruits.add("Pineapple")
 
 fruits.remove("apple")
