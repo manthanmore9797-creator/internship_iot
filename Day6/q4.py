@@ -7,6 +7,6 @@
 
 monday = {"Shlok", "Priya ","Amit","Rahul"}
 tuesday = {"Priya","Shlok","Rohan","kiran"}
-print("Both Days:",monday & tuesday)
-print("Only Monday:",monday - tuesday)
-print("Only tuesday",tuesday - monday)
+print("Attend Both Days:",monday & tuesday)
+print("Attend Only Monday:",monday - tuesday)
+print("Attend Only tuesday",tuesday - monday)
