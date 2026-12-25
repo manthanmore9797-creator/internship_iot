@@ -8,26 +8,21 @@ class Item:
         self.price = price
 
 class Cart:
-    def __init__(self):
-        self.items = []
-
-    def add_item(self, item):
-        self.items.append(item)
+    def __init__(self, items):
+        self.items = items
 
     def total_price(self):
         total = 0
-        for item in self.items:
-            total = total + item.price
+
+        for i in self.items:
+            total = total + i.price
+
         return total
 
-i1 = Item("Laptop", 50000)
-i2 = Item("Mouse", 500)
-i3 = Item("Keyboard", 1000)
+i1 = Item("Apple", 100)
+i2 = Item("Mango", 50)
+i3 = Item("Banana", 30)
 
-c = Cart()
+c1 = Cart([i1, i2, i3])
 
-c.add_item(i1)
-c.add_item(i2)
-c.add_item(i3)
-
-print("Total Price:", c.total_price())
+print("Total Price:", c1.total_price())

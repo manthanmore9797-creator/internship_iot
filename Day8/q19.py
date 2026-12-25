@@ -2,30 +2,24 @@
 #Create a class Team that contains multiple players.
 #Add a method to display team members.
 
-class player:
-    def __init__(self, name):
+
+class Employee:
+    def __init__(self, name, salary):
         self.name = name
+        self.salary = salary
 
-class Team:
-    def __init__(self):
-        self.players = []
-
-    def add_player(self, player):
-        self.player.append(player)
+class Company:
+    def __init__(self, employees):
+        self.employees = employees
 
     def display(self):
-        print("Team Members:")
-        for player in self.players:
-            print(player.name)
+        for e in self.employees:
+            print("Name:", e.name)
+            print("Salary:", e.salary)
 
-p1 = player("Virat")
-p2 = player("Rohit")
-p3 = player("Dhoni")
+e1 = Employee("Rahul", 25000)
+e2 = Employee("Amit", 30000)
 
-t = Team()
+c1 = Company([e1, e2])
 
-t.add_player(p1)
-t.add_player(p2)
-t.add_player(p3)
-
-t.display()
+c1.display()

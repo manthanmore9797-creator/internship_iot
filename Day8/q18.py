@@ -4,33 +4,22 @@
 
 
 class Employee:
-    def __init__(self,name,salary):
+    def __init__(self, name, salary):
         self.name = name
         self.salary = salary
 
-class company:
-    def __init__(self):
-        self.employees = []
-
-    def add_employee(self, emp):
-        self.employees.append(emp)
-
+class Company:
+    def __init__(self, employees):
+        self.employees = employees
 
     def display(self):
-        for emp in self.employees:
-            print("Name:", emp.name)
-            print("Salary:", emp.salary)
-            print("----------------")
+        for e in self.employees:
+            print("Name:", e.name)
+            print("Salary:", e.salary)
 
+e1 = Employee("Rahul", 25000)
+e2 = Employee("Amit", 30000)
 
-e1 = Employee("Rahul", 30000)
-e2 = Employee("Amit", 40000)
-e3 = Employee("Priya", 50000)
+c1 = Company([e1, e2])
 
-c = company()
-
-c.add_employee(e1)
-c.add_employee(e2)
-c.add_employee(e3)
-
-c.display()
+c1.display()
