@@ -1,0 +1,6 @@
+#Q2.Given a list of integers, use map() to create a new list 
+# containing the cube of each number.
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+result = list(map(lambda n : n**3 , numbers))
+print(result)
